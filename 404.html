@@ -1,25 +1,44 @@
----
-permalink: /404.html
-layout: default
----
-
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page not found · Ashiqur Rahman</title>
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <style>
+        .nf {
+            min-height: 100vh; min-height: 100svh;
+            display: grid; place-items: center; text-align: center;
+            position: relative; overflow: hidden;
+        }
+        .nf-code {
+            font-family: var(--font-head); font-weight: 900;
+            font-size: clamp(6rem, 22vw, 14rem); line-height: 1;
+            background: linear-gradient(120deg, var(--accent-strong), var(--accent-2));
+            -webkit-background-clip: text; background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nf h1 { font-size: clamp(1.4rem, 4vw, 2rem); margin-top: 0.5rem; }
+        .nf p { color: var(--text-muted); margin: 1rem 0 2rem; }
+    </style>
+</head>
+<body>
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <main class="nf container">
+        <div style="position:relative;z-index:1;">
+            <div class="nf-code">404</div>
+            <h1>This page took a wrong turn.</h1>
+            <p>The page you're looking for doesn't exist or has moved.</p>
+            <a href="/" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-9 9 9"/><path d="M9 21V9h6v12"/></svg>
+                Back to Home
+            </a>
+        </div>
+    </main>
+</body>
+</html>
