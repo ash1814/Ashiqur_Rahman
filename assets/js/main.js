@@ -51,10 +51,10 @@
     var rotator = document.getElementById("rotator");
     if (rotator && !reduceMotion) {
         var roles = [
-            "QA Automation Engineer",
+            "QA & Platform Quality Lead",
+            "Release Manager",
             "Certified ScrumMaster®",
-            "Test Strategist",
-            "Automation Framework Builder"
+            "UAT & Incident Lead"
         ];
         var r = 0, c = 0, deleting = false;
         function typeLoop() {
@@ -77,7 +77,7 @@
         }
         typeLoop();
     } else if (rotator) {
-        rotator.textContent = "QA Automation Engineer";
+        rotator.textContent = "QA & Platform Quality Lead";
     }
 
     /* ---------- Scroll reveal ---------- */
